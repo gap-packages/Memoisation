@@ -20,7 +20,7 @@ Persons := [
     IsMaintainer := true,
     FirstNames := "Michael",
     LastName := "Torpey",
-    WWWHome := "https://mtorpey.github.io/",
+    WWWHome := "https://myoung.uk/",
     Email := "mct25@st-andrews.ac.uk",
     PostalAddress := Concatenation(
                "School of Computer Science\n",
