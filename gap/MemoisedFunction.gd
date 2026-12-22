@@ -19,7 +19,7 @@
 #!     * `funcname` - string that will be used to uniquely describe this
 #!       function, among all functions being stored in the present `cache`.  If
 #!       two functions have the same `cache` and the same `funcname`, they will
-#!       save and load each others' cached results.  If `NameFunction(func)` is
+#!       save and load each other's cached results.  If `NameFunction(func)` is
 #!       "unknown", (e.g. if `func` was only defined inside this call to
 #!       `MemoisedFunction`) then specifying a `funcname` is mandatory;
 #!       otherwise, `NameFunction(func)` will be used by default.
